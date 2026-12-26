@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **Frontend Technologies**
 
-- 🌱 I’m currently learning **Frontend and Backend Technologies.**
+<!-- - 🌱 I’m currently learning **Frontend and Backend Technologies.** -->
 
 - 👨‍💻 All of my projects are available at [https://github.com/sachinjadhav633](https://github.com/sachinjadhav633)
 
